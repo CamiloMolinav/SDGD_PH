@@ -8,7 +8,7 @@ from clases.excepciones import ErrorSDGD
 # Clase Administrador
 class Administrador(Usuario):
     rol = "administrador"
- 
+    # Definimos el metodo ver_herramientas para poder ver las herramientas disponibles para el administrador.
     def ver_herramientas(self):
         return ["Registrar paquete", "Entregar paquete",
                 "Registrar cargo", "Consultar apartamento",

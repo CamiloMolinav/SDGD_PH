@@ -2,13 +2,17 @@ import tkinter as tk
 from tkinter import ttk
 from tkinter import messagebox
 from clases.excepciones import ErrorSDGD
+from ventanas.menu import MenuPrincipal
+
 
  
  
- 
+# Clase VentanaInicio
 class VentanaInicio(tk.Tk):
     """Pide el usuario y la clave."""
- 
+    # atributos
+    # conjunto = None
+
     def __init__(self, conjunto):
         super().__init__()
         self.conjunto = conjunto
@@ -30,14 +34,15 @@ class VentanaInicio(tk.Tk):
         self.boton.grid(row=3, columnspan=2, sticky="ew", pady=(16, 0))
         self.bind("<Return>", lambda evento: self.entrar())
         self.campo_usuario.focus()
- 
+        
+    # Definimos el metodo entrar para poder autenticar al usuario y abrir el menu principal.
     def entrar(self):
-         try:
+        try:
             usuario = self.conjunto.autenticar(
-                self.campo_usuario.get().strip(), self.campo_clave.get())
-            except ErrorSDGD as error:
+            self.campo_usuario.get().strip(), self.campo_clave.get())
+        except ErrorSDGD as error:
             messagebox.showerror("SDGD PH", str(error), parent=self)
-            
             return
         self.campo_clave.delete(0, tk.END)
-        messagebox.showinfo("SDGD PH", f"Hola, {usuario.nombre}", parent=self)
+        self.withdraw()
+        MenuPrincipal(self, self.conjunto, usuario)

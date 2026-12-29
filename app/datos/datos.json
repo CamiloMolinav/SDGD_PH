@@ -1,1 +1,73 @@
-{}
+{
+  "usuarios": {
+    "1001": {
+      "rol": "administrador",
+      "nombre": "Marta Ruiz",
+      "contacto": "3000000001",
+      "clave_acceso": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+      "apartamento": null,
+      "activo": true
+    },
+    "1002": {
+      "rol": "propietario",
+      "nombre": "Ana Pérez",
+      "contacto": "3000000002",
+      "clave_acceso": "e82827b00b2ca8620beb37f879778c082b292a52270390cff35b6fe3157f4e8b",
+      "apartamento": "T1-101",
+      "activo": true
+    },
+    "1003": {
+      "rol": "arrendatario",
+      "nombre": "Luis Gómez",
+      "contacto": "3000000003",
+      "clave_acceso": "ec7908dc8241f0e4340266990dfe6001b1757084d891c6758bfaac826750009a",
+      "apartamento": "T1-101",
+      "activo": true
+    },
+    "1004": {
+      "rol": "invitado",
+      "nombre": "Sara Díaz",
+      "contacto": "3000000004",
+      "clave_acceso": "926b4b8a00cfab44b758450fa6bf188d4bf8541c2fd6b3d9b93d152d43a99f64",
+      "apartamento": "T1-101",
+      "activo": true
+    }
+  },
+  "apartamentos": {
+    "T1-101": {
+      "propietario": "Ana Pérez",
+      "arrendatario": "Luis Gómez",
+      "parqueadero": 15,
+      "estado_financiero": {
+        "cuotas": 0,
+        "cargos_parqueadero": 0,
+        "multas": 0
+      },
+      "solicitudes": [],
+      "paquetes": [
+        {
+          "descripcion": "Caja pequeña",
+          "fecha_llegada": "2026-12-29T17:50:26",
+          "entregado": false
+        },
+        {
+          "descripcion": "Sobre",
+          "fecha_llegada": "2026-12-29T17:51:24",
+          "entregado": false
+        }
+      ]
+    },
+    "T1-102": {
+      "propietario": null,
+      "arrendatario": null,
+      "parqueadero": null,
+      "estado_financiero": {
+        "cuotas": 0,
+        "cargos_parqueadero": 0,
+        "multas": 0
+      },
+      "solicitudes": [],
+      "paquetes": []
+    }
+  }
+}
