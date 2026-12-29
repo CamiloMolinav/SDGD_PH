@@ -1,0 +1,16 @@
+{
+  "apartamentos": {
+    "101": {
+      "arrendatario": null,
+      "paquetes": [
+        "Caja pequeña",
+        "Sobre"
+      ],
+      "estado_financiero": {
+        "cuotas": 100,
+        "cargos_parqueadero": 50,
+        "multas": 50000
+      }
+    }
+  }
+}
