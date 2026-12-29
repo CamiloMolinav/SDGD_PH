@@ -3,7 +3,9 @@
 Sistema de gestión documental de propiedad horizontal. Es un programa de escritorio hecho 100% en Python que organiza la información de un conjunto residencial: usuarios, apartamentos, pagos, parqueaderos, solicitudes y paquetes.
 
 Proyecto académico de Programación Orientada a Objetos.
-Autor: Brayan Camilo Molina Vera.
+Autores: 
+-Brayan Camilo Molina Vera.
+-diana carolina fontecha.
 
 
 ## Qué permite hacer
