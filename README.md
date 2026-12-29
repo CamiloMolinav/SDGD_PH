@@ -5,7 +5,7 @@ Sistema de gestión documental de propiedad horizontal. Es un programa de escrit
 Proyecto académico de Programación Orientada a Objetos.
 Autores: 
 -Brayan Camilo Molina Vera.
--diana carolina fontecha.
+-Diana Carolina Fontecha.
 
 
 ## Qué permite hacer
