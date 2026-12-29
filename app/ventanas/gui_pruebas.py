@@ -2,7 +2,7 @@
 import shutil
 import tkinter as tk
 from tkinter import messagebox
-from app.almacenamiento_json import cargar_datos, guardar_datos
+from app.datos.almacenamiento_json import cargar_datos, guardar_datos
 
 BASE_DIR = Path(__file__).resolve().parent
 RUTA_DATOS = BASE_DIR / "datos_sdgd.json"
